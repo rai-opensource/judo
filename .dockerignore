@@ -1,0 +1,6 @@
+# Local environments and build products of the host must not enter the image
+.git
+.pixi
+**/__pycache__
+mujoco_extensions/build
+mujoco_extensions/policy_rollout/*.so
